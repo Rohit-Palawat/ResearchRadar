@@ -1,0 +1,7 @@
+arxiv
+feedparser
+google-genai
+requests
+python-dotenv
+fastapi
+uvicorn
