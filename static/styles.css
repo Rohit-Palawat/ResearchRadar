@@ -1,2 +1,939 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-:root{color-scheme:dark;--bg:#090d17;--panel:#101624;--line:#263044;--muted:#8b99b0;--text:#eef1fa;--purple:#a99aff;--cyan:#6ae3e8}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',system-ui,sans-serif}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:2px solid var(--purple);outline-offset:3px}.app{display:flex;min-height:100vh}.sidebar{width:248px;flex:none;border-right:1px solid #202b3b;padding:30px 17px;display:flex;flex-direction:column;background:#0c111c;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:12px;color:#eaeaff;text-decoration:none;font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.7px;font-size:22px;padding:0 12px 48px}.brand-icon{width:38px;height:38px;background:#6556bd;border:1px solid #aa9aee;display:grid;place-items:center;border-radius:11px;font-size:25px;box-shadow:0 0 24px #7162e545}.brand-bold{font-weight:700}.brand small{display:block;font-family:'DM Sans';letter-spacing:1.8px;font-size:8px;color:#8790aa;margin-top:3px}.nav-label{font-size:10px;letter-spacing:2px;font-weight:800;color:#66748d;margin:0 13px 13px}.nav-label-top{margin-top:36px}.nav-item,.quick-topics button{width:100%;border:0;background:transparent;color:#9aa6ba;text-align:left;display:flex;align-items:center;gap:14px;padding:13px 14px;border-radius:9px;font-size:13px;margin:3px 0}.nav-item span{font-size:19px}.nav-item.active,.nav-item:hover{background:#242542;color:#c2b7ff}.quick-topics button{justify-content:space-between;padding:10px 13px}.quick-topics button:hover{color:white;background:#1a2231}.quick-topics span{color:#717e94}.side-bottom{margin-top:auto;border-top:1px solid #263044;padding:23px 11px 0;display:flex;gap:11px;color:#9ca9bd;font-size:11px}.side-bottom strong{display:block;color:#dbe7e2;font-weight:600;margin-top:3px}.status-dot,.pulse{background:#60daa8;box-shadow:0 0 10px #5fdbaa90;border-radius:50%;width:7px;height:7px;flex:none}.shell{flex:1;min-width:0}.topbar{height:75px;border-bottom:1px solid #1c2839;display:flex;align-items:center;justify-content:space-between;padding:0 48px}.breadcrumb{font-size:13px;color:#738199}.breadcrumb span{margin:0 11px;color:#45536a}.breadcrumb strong{color:#e5e8f4;font-weight:500}.top-actions{display:flex;align-items:center;gap:19px}.top-date{color:#8b9ab1;font-size:12px}.avatar{width:34px;height:34px;display:grid;place-items:center;border:1px solid #7367ac;background:#2f2a52;border-radius:50%;font-size:11px;color:#d3c9ff;font-weight:800}main{max-width:1280px;padding:36px 48px 18px;margin:auto}.hero{min-height:355px;border:1px solid #3d365f;background:radial-gradient(ellipse at 91% 12%,#493a7659,transparent 47%),linear-gradient(120deg,#17152a,#111b2c 75%);border-radius:18px;padding:35px 40px;position:relative;overflow:hidden}.hero-glow{position:absolute;right:-75px;top:-100px;width:390px;height:390px;border:1px solid #7e68a438;border-radius:50%;box-shadow:0 0 0 44px #8277d008,0 0 0 97px #8277d008,0 0 0 145px #8277d008;pointer-events:none}.eyebrow,.section-kicker{font-size:10px;letter-spacing:2.2px;color:#ac9cff;font-weight:800;display:flex;align-items:center;gap:9px}.hero h1{font:700 clamp(34px,4vw,52px)/1.13 'Space Grotesk';letter-spacing:-2.7px;margin:19px 0 12px}.hero h1 em{font-style:normal;color:#a896fd}.hero p{color:#a3acc4;font-size:13px;line-height:1.8;max-width:570px;margin:0 0 25px}.search-bar{display:flex;gap:5px;align-items:center;background:#f5f6fd;padding:5px 5px 5px 16px;border-radius:11px;max-width:690px;position:relative}.search-icon{color:#5c6680;font-size:26px}.search-bar input{flex:1;width:30px;min-width:0;border:0;outline:none;color:#222839;background:transparent;padding:11px;font-size:13px}.search-bar button,.primary-small{background:#7463df;border:0;color:white;font-size:12px;font-weight:800;border-radius:8px;padding:14px 18px;white-space:nowrap}.search-bar button:hover,.primary-small:hover{background:#8979ec}.search-bar button:disabled{opacity:.65;cursor:wait}.hero-footer{display:flex;gap:22px;align-items:center;flex-wrap:wrap;color:#8c92ae;font-size:11px;margin-top:15px}.publish-control{display:flex;align-items:center;gap:6px;cursor:pointer}.publish-control input{accent-color:#8d7df2}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin:23px 0 38px}.stat{border:1px solid var(--line);background:var(--panel);border-radius:13px;padding:22px 23px;display:flex;gap:17px;align-items:center}.stat-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:11px;font-size:23px}.violet{background:#2d2650;color:#b5a7ff}.cyan{background:#153a45;color:#73d4ee}.green{background:#193a36;color:#69d7b0}.stat-text{color:#9ba6bc;font-size:12px}.stat-text strong{display:block;font:700 27px 'Space Grotesk';color:white;margin-top:4px}.section-head{display:flex;justify-content:space-between;gap:18px;align-items:end;margin-bottom:19px}.section-kicker{font-size:10px}.section-head h2{font:700 25px 'Space Grotesk';letter-spacing:-.7px;margin:8px 0}.section-head p{font-size:12px;color:var(--muted);margin:0}.section-tools{display:flex;gap:9px}.section-tools input{background:#141c2b;border:1px solid #303b50;border-radius:8px;padding:11px;color:white;font-size:12px;width:170px}.outline-btn{background:#182031;border:1px solid #333e53;border-radius:8px;padding:11px 15px;color:#e8eafa;font-size:12px;font-weight:700}.outline-btn:hover{background:#26324a}.digest-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.digest-card{border:1px solid var(--line);background:#111725;border-radius:13px;padding:22px;display:flex;flex-direction:column;min-height:205px;transition:transform .2s,border .2s}.digest-card:hover{transform:translateY(-3px);border-color:#6e609e}.card-top{display:flex;align-items:center;justify-content:space-between}.tag{border-radius:5px;background:#262544;color:#b9adff;font-size:10px;font-weight:800;padding:6px 9px;text-transform:uppercase;letter-spacing:.7px}.date{font-size:11px;color:#75839a}.digest-card h3{font:700 18px 'Space Grotesk';margin:19px 0 9px}.digest-card p{color:#8290a6;font-size:12px;line-height:1.65;margin:0 0 22px;flex:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.card-foot{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #273043;padding-top:16px}.sources{font-size:11px;color:#8796ab}.card-foot button{border:0;background:transparent;color:#b2a5ff;font-size:12px;font-weight:800}.message{padding:13px 16px;border:1px solid #655697;background:#29223e;color:#dfd4ff;border-radius:9px;font-size:13px;margin-bottom:18px}.message.error{border-color:#89535e;background:#35202b;color:#ffc2ca}.loading,.empty{grid-column:1/-1;border:1px dashed #354157;border-radius:12px;text-align:center;padding:55px 20px;color:#91a0b7;font-size:13px}footer{border-top:1px solid #233044;margin-top:70px;padding:23px 0;color:#6e7b91;font-weight:700;font-size:10px;letter-spacing:1px}footer span{padding:0 8px}.footer-right{float:right;font-weight:400;letter-spacing:0}.modal[hidden],.message[hidden]{display:none}.modal{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;padding:20px}.modal-backdrop{position:absolute;inset:0;background:#02050bdc;backdrop-filter:blur(4px)}.modal-panel{position:relative;background:#101725;border:1px solid #46506d;border-radius:16px;width:min(850px,100%);max-height:90vh;display:flex;flex-direction:column;box-shadow:0 25px 100px #0009}.modal-head{display:flex;justify-content:space-between;padding:27px 32px 19px;border-bottom:1px solid #283349}.modal-head h2{font:700 25px 'Space Grotesk';margin:7px 0}.modal-head p{color:#91a0b6;font-size:12px;margin:0}.close-btn{background:#222b3c;border:0;border-radius:8px;color:#ddd;padding:9px 13px;align-self:flex-start}.markdown{padding:12px 32px 35px;overflow-y:auto;color:#c3cee0;line-height:1.8;font-size:14px}.markdown h1,.markdown h2,.markdown h3{color:#f4f3ff;font-family:'Space Grotesk';line-height:1.4}.markdown h1{font-size:24px}.markdown h2{font-size:20px;margin-top:27px}.markdown h3{font-size:17px;margin-top:23px}.markdown a{color:#a99cff;overflow-wrap:anywhere}.markdown li{margin:9px 0}.markdown p{margin:12px 0}.modal-bottom{border-top:1px solid #263044;padding:17px 30px;display:flex;justify-content:flex-end;gap:11px}@media(max-width:1100px){.digest-grid{grid-template-columns:repeat(2,1fr)}main{padding:28px}.topbar{padding:0 28px}.sidebar{width:210px}}@media(max-width:750px){.app{display:block}.sidebar{position:static;width:auto;height:auto;padding:15px 18px;border-right:0;border-bottom:1px solid #263044}.brand{padding:0;font-size:18px}.brand small,.nav-label,.sidebar nav,.quick-topics,.side-bottom{display:none}.topbar{height:53px;padding:0 18px}main{padding:18px}.top-date{display:none}.hero{padding:27px 20px;min-height:auto}.hero h1{letter-spacing:-1.6px}.hero p{font-size:12px}.search-bar{flex-wrap:wrap}.search-bar input{width:calc(100% - 52px)}.search-bar button{width:100%}.stats{gap:8px;margin:14px 0 27px}.stat{padding:13px 9px;gap:7px;flex-direction:column;align-items:flex-start}.stat-icon{width:30px;height:30px;font-size:17px}.stat-text{font-size:10px}.stat-text strong{font-size:23px}.digest-grid{grid-template-columns:1fr}.section-head{align-items:stretch;flex-direction:column}.section-tools input{flex:1}.modal-head,.markdown{padding-left:20px;padding-right:20px}.modal-bottom{padding:14px;flex-wrap:wrap}footer .footer-right{display:none}}
+
+/* =========================================
+   RESEARCHRADAR - MAIN STYLESHEET
+========================================= */
+
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+/* =========================================
+   1. ROOT VARIABLES AND RESET
+========================================= */
+
+:root {
+  color-scheme: dark;
+  --bg: #090d17;
+  --panel: #101624;
+  --line: #263044;
+  --muted: #8b99b0;
+  --text: #eef1fa;
+  --purple: #a99aff;
+  --cyan: #6ae3e8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 3px;
+}
+
+/* =========================================
+   2. MAIN APPLICATION LAYOUT
+========================================= */
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 248px;
+  flex: none;
+  border-right: 1px solid #202b3b;
+  padding: 30px 17px;
+  display: flex;
+  flex-direction: column;
+  background: #0c111c;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.shell {
+  flex: 1;
+  min-width: 0;
+}
+
+/* =========================================
+   3. SIDEBAR BRAND
+========================================= */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #eaeaff;
+  text-decoration: none;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.7px;
+  font-size: 22px;
+  padding: 0 12px 48px;
+}
+
+.brand-icon {
+  width: 38px;
+  height: 38px;
+  background: #6556bd;
+  border: 1px solid #aa9aee;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  font-size: 25px;
+  box-shadow: 0 0 24px #7162e545;
+}
+
+.brand-bold {
+  font-weight: 700;
+}
+
+.brand small {
+  display: block;
+  font-family: "DM Sans", sans-serif;
+  letter-spacing: 1.8px;
+  font-size: 8px;
+  color: #8790aa;
+  margin-top: 3px;
+}
+
+/* =========================================
+   4. SIDEBAR NAVIGATION
+========================================= */
+
+.nav-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 800;
+  color: #66748d;
+  margin: 0 13px 13px;
+}
+
+.nav-label-top {
+  margin-top: 36px;
+}
+
+.nav-item,
+.quick-topics button {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: #9aa6ba;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 14px;
+  border-radius: 9px;
+  font-size: 13px;
+  margin: 3px 0;
+}
+
+.nav-item span {
+  font-size: 19px;
+}
+
+.nav-item.active,
+.nav-item:hover {
+  background: #242542;
+  color: #c2b7ff;
+}
+
+.quick-topics button {
+  justify-content: space-between;
+  padding: 10px 13px;
+}
+
+.quick-topics button:hover {
+  color: white;
+  background: #1a2231;
+}
+
+.quick-topics span {
+  color: #717e94;
+}
+
+/* =========================================
+   5. SIDEBAR ENGINE STATUS
+========================================= */
+
+.side-bottom {
+  margin-top: auto;
+  border-top: 1px solid #263044;
+  padding: 23px 11px 0;
+  display: flex;
+  gap: 11px;
+  color: #9ca9bd;
+  font-size: 11px;
+}
+
+.side-bottom strong {
+  display: block;
+  color: #dbe7e2;
+  font-weight: 600;
+  margin-top: 3px;
+}
+
+.status-dot,
+.pulse {
+  background: #60daa8;
+  box-shadow: 0 0 10px #5fdbaa90;
+  border-radius: 50%;
+  width: 7px;
+  height: 7px;
+  flex: none;
+}
+
+/* =========================================
+   6. TOP NAVIGATION BAR
+========================================= */
+
+.topbar {
+  height: 75px;
+  border-bottom: 1px solid #1c2839;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 48px;
+}
+
+.breadcrumb {
+  font-size: 13px;
+  color: #738199;
+}
+
+.breadcrumb span {
+  margin: 0 11px;
+  color: #45536a;
+}
+
+.breadcrumb strong {
+  color: #e5e8f4;
+  font-weight: 500;
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+}
+
+.top-date {
+  color: #8b9ab1;
+  font-size: 12px;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #7367ac;
+  background: #2f2a52;
+  border-radius: 50%;
+  font-size: 11px;
+  color: #d3c9ff;
+  font-weight: 800;
+}
+
+/* =========================================
+   7. MAIN CONTENT
+========================================= */
+
+main {
+  max-width: 1280px;
+  padding: 36px 48px 18px;
+  margin: auto;
+}
+
+/* =========================================
+   8. HERO SECTION
+========================================= */
+
+.hero {
+  min-height: 355px;
+  border: 1px solid #3d365f;
+  background:
+    radial-gradient(
+      ellipse at 91% 12%,
+      #493a7659,
+      transparent 47%
+    ),
+    linear-gradient(
+      120deg,
+      #17152a,
+      #111b2c 75%
+    );
+  border-radius: 18px;
+  padding: 35px 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-glow {
+  position: absolute;
+  right: -75px;
+  top: -100px;
+  width: 390px;
+  height: 390px;
+  border: 1px solid #7e68a438;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 44px #8277d008,
+    0 0 0 97px #8277d008,
+    0 0 0 145px #8277d008;
+  pointer-events: none;
+}
+
+.eyebrow,
+.section-kicker {
+  font-size: 10px;
+  letter-spacing: 2.2px;
+  color: #ac9cff;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.hero h1 {
+  font: 700 clamp(34px, 4vw, 52px) / 1.13 "Space Grotesk";
+  letter-spacing: -2.7px;
+  margin: 19px 0 12px;
+}
+
+.hero h1 em {
+  font-style: normal;
+  color: #a896fd;
+}
+
+.hero p {
+  color: #a3acc4;
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 570px;
+  margin: 0 0 25px;
+}
+
+/* =========================================
+   9. RESEARCH SEARCH BAR
+========================================= */
+
+.search-bar {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  background: #f5f6fd;
+  padding: 5px 5px 5px 16px;
+  border-radius: 11px;
+  max-width: 690px;
+  position: relative;
+}
+
+.search-icon {
+  color: #5c6680;
+  font-size: 26px;
+}
+
+.search-bar input {
+  flex: 1;
+  width: 30px;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  color: #222839;
+  background: transparent;
+  padding: 11px;
+  font-size: 13px;
+}
+
+.search-bar button,
+.primary-small {
+  background: #7463df;
+  border: 0;
+  color: white;
+  font-size: 12px;
+  font-weight: 800;
+  border-radius: 8px;
+  padding: 14px 18px;
+  white-space: nowrap;
+}
+
+.search-bar button:hover,
+.primary-small:hover {
+  background: #8979ec;
+}
+
+.search-bar button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+/* =========================================
+   10. HERO FOOTER
+========================================= */
+
+.hero-footer {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  flex-wrap: wrap;
+  color: #8c92ae;
+  font-size: 11px;
+  margin-top: 15px;
+}
+
+.publish-control {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.publish-control input {
+  accent-color: #8d7df2;
+}
+
+/* =========================================
+   11. STATISTICS CARDS
+========================================= */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+  margin: 23px 0 38px;
+}
+
+.stat {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 13px;
+  padding: 22px 23px;
+  display: flex;
+  gap: 17px;
+  align-items: center;
+}
+
+.stat-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 11px;
+  font-size: 23px;
+}
+
+.violet {
+  background: #2d2650;
+  color: #b5a7ff;
+}
+
+.cyan {
+  background: #153a45;
+  color: #73d4ee;
+}
+
+.green {
+  background: #193a36;
+  color: #69d7b0;
+}
+
+.stat-text {
+  color: #9ba6bc;
+  font-size: 12px;
+}
+
+.stat-text strong {
+  display: block;
+  font: 700 27px "Space Grotesk";
+  color: white;
+  margin-top: 4px;
+}
+
+/* =========================================
+   12. DIGEST LIBRARY HEADER
+========================================= */
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: end;
+  margin-bottom: 19px;
+}
+
+.section-kicker {
+  font-size: 10px;
+}
+
+.section-head h2 {
+  font: 700 25px "Space Grotesk";
+  letter-spacing: -0.7px;
+  margin: 8px 0;
+}
+
+.section-head p {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.section-tools {
+  display: flex;
+  gap: 9px;
+}
+
+.section-tools input {
+  background: #141c2b;
+  border: 1px solid #303b50;
+  border-radius: 8px;
+  padding: 11px;
+  color: white;
+  font-size: 12px;
+  width: 170px;
+}
+
+.outline-btn {
+  background: #182031;
+  border: 1px solid #333e53;
+  border-radius: 8px;
+  padding: 11px 15px;
+  color: #e8eafa;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.outline-btn:hover {
+  background: #26324a;
+}
+
+/* =========================================
+   13. DIGEST CARD GRID
+========================================= */
+
+.digest-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.digest-card {
+  border: 1px solid var(--line);
+  background: #111725;
+  border-radius: 13px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  min-height: 205px;
+  transition: transform 0.2s, border 0.2s;
+}
+
+.digest-card:hover {
+  transform: translateY(-3px);
+  border-color: #6e609e;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tag {
+  border-radius: 5px;
+  background: #262544;
+  color: #b9adff;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 6px 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+.date {
+  font-size: 11px;
+  color: #75839a;
+}
+
+.digest-card h3 {
+  font: 700 18px "Space Grotesk";
+  margin: 19px 0 9px;
+}
+
+.digest-card p {
+  color: #8290a6;
+  font-size: 12px;
+  line-height: 1.65;
+  margin: 0 0 22px;
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #273043;
+  padding-top: 16px;
+}
+
+.sources {
+  font-size: 11px;
+  color: #8796ab;
+}
+
+.card-foot button {
+  border: 0;
+  background: transparent;
+  color: #b2a5ff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* =========================================
+   14. NOTIFICATIONS AND LOADING
+========================================= */
+
+.message {
+  padding: 13px 16px;
+  border: 1px solid #655697;
+  background: #29223e;
+  color: #dfd4ff;
+  border-radius: 9px;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.message.error {
+  border-color: #89535e;
+  background: #35202b;
+  color: #ffc2ca;
+}
+
+.loading,
+.empty {
+  grid-column: 1 / -1;
+  border: 1px dashed #354157;
+  border-radius: 12px;
+  text-align: center;
+  padding: 55px 20px;
+  color: #91a0b7;
+  font-size: 13px;
+}
+
+/* =========================================
+   15. FOOTER
+========================================= */
+
+footer {
+  border-top: 1px solid #233044;
+  margin-top: 70px;
+  padding: 23px 0;
+  color: #6e7b91;
+  font-weight: 700;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+footer span {
+  padding: 0 8px;
+}
+
+.footer-right {
+  float: right;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+/* =========================================
+   16. MODAL WINDOW
+========================================= */
+
+.modal[hidden],
+.message[hidden] {
+  display: none;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: #02050bdc;
+  backdrop-filter: blur(4px);
+}
+
+.modal-panel {
+  position: relative;
+  background: #101725;
+  border: 1px solid #46506d;
+  border-radius: 16px;
+  width: min(850px, 100%);
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 25px 100px #0009;
+}
+
+.modal-head {
+  display: flex;
+  justify-content: space-between;
+  padding: 27px 32px 19px;
+  border-bottom: 1px solid #283349;
+}
+
+.modal-head h2 {
+  font: 700 25px "Space Grotesk";
+  margin: 7px 0;
+}
+
+.modal-head p {
+  color: #91a0b6;
+  font-size: 12px;
+  margin: 0;
+}
+
+.close-btn {
+  background: #222b3c;
+  border: 0;
+  border-radius: 8px;
+  color: #ddd;
+  padding: 9px 13px;
+  align-self: flex-start;
+}
+
+/* =========================================
+   17. MARKDOWN DIGEST CONTENT
+========================================= */
+
+.markdown {
+  padding: 12px 32px 35px;
+  overflow-y: auto;
+  color: #c3cee0;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.markdown h1,
+.markdown h2,
+.markdown h3 {
+  color: #f4f3ff;
+  font-family: "Space Grotesk";
+  line-height: 1.4;
+}
+
+.markdown h1 {
+  font-size: 24px;
+}
+
+.markdown h2 {
+  font-size: 20px;
+  margin-top: 27px;
+}
+
+.markdown h3 {
+  font-size: 17px;
+  margin-top: 23px;
+}
+
+.markdown a {
+  color: #a99cff;
+  overflow-wrap: anywhere;
+}
+
+.markdown li {
+  margin: 9px 0;
+}
+
+.markdown p {
+  margin: 12px 0;
+}
+
+/* =========================================
+   18. MODAL ACTION BUTTONS
+========================================= */
+
+.modal-bottom {
+  border-top: 1px solid #263044;
+  padding: 17px 30px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 11px;
+}
+
+/* =========================================
+   19. TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+  .digest-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  main {
+    padding: 28px;
+  }
+
+  .topbar {
+    padding: 0 28px;
+  }
+
+  .sidebar {
+    width: 210px;
+  }
+}
+
+/* =========================================
+   20. MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 750px) {
+  .app {
+    display: block;
+  }
+
+  .sidebar {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 15px 18px;
+    border-right: 0;
+    border-bottom: 1px solid #263044;
+  }
+
+  .brand {
+    padding: 0;
+    font-size: 18px;
+  }
+
+  .brand small,
+  .nav-label,
+  .sidebar nav,
+  .quick-topics,
+  .side-bottom {
+    display: none;
+  }
+
+  .topbar {
+    height: 53px;
+    padding: 0 18px;
+  }
+
+  main {
+    padding: 18px;
+  }
+
+  .top-date {
+    display: none;
+  }
+
+  .hero {
+    padding: 27px 20px;
+    min-height: auto;
+  }
+
+  .hero h1 {
+    letter-spacing: -1.6px;
+  }
+
+  .hero p {
+    font-size: 12px;
+  }
+
+  .search-bar {
+    flex-wrap: wrap;
+  }
+
+  .search-bar input {
+    width: calc(100% - 52px);
+  }
+
+  .search-bar button {
+    width: 100%;
+  }
+
+  .stats {
+    gap: 8px;
+    margin: 14px 0 27px;
+  }
+
+  .stat {
+    padding: 13px 9px;
+    gap: 7px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .stat-icon {
+    width: 30px;
+    height: 30px;
+    font-size: 17px;
+  }
+
+  .stat-text {
+    font-size: 10px;
+  }
+
+  .stat-text strong {
+    font-size: 23px;
+  }
+
+  .digest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-head {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .section-tools input {
+    flex: 1;
+  }
+
+  .modal-head,
+  .markdown {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .modal-bottom {
+    padding: 14px;
+    flex-wrap: wrap;
+  }
+
+  footer .footer-right {
+    display: none;
+  }
+}
