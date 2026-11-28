@@ -5,7 +5,7 @@ from google import genai
 from google.genai import types
 
 # ===== Model yahan change karo =====
-MODEL = "gemini-flash-lite-latest"
+MODEL = "gemini-3.5-flash-lite"
 # ===================================
 
 RETRIES = 2
